@@ -1,58 +1,67 @@
-# Sameer Prajapati
+<div align="center">
 
-**Electrical Engineering Undergraduate · National Institute of Technology, Silchar**
+# SAMEER PRAJAPATI
 
-Building engineering models that connect **power systems, control theory and industrial data monitoring**. Interested in core electrical engineering, energy systems and practical engineering research.
+**Electrical Engineering · NIT Silchar**
 
-[LinkedIn](https://www.linkedin.com/in/sameer-prajapati-9424aa348/) · [Thermal Plant Demo](https://sameer-thermal-plant-demo.bushyjoy1024.chatgpt.site) · [Aircraft Servo Demo](https://sameer-mythic-servo-control.bushyjoy1024.chatgpt.site)
+Power Systems &nbsp; / &nbsp; Control Engineering &nbsp; / &nbsp; Industrial Monitoring
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-192B3B?style=for-the-badge&logo=linkedin&logoColor=56B6D9&labelColor=0D1117)](https://www.linkedin.com/in/sameer-prajapati-9424aa348/) [![Power Plant](https://img.shields.io/badge/100_MW_Plant-Live_Demo-192B3B?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://sameer-thermal-plant-demo.bushyjoy1024.chatgpt.site) [![MYTHIC](https://img.shields.io/badge/MYTHIC-Live_Demo-192B3B?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://sameer-mythic-servo-control.bushyjoy1024.chatgpt.site)
+
+</div>
 
 ---
+
+Electrical engineering undergraduate building simulation-driven systems at the intersection of **energy, automation and control**. Interested in core electrical engineering internships, energy systems and practical engineering research.
 
 ## Featured engineering projects
 
-### 100 MW Thermal Power Plant | Dynamic Simulation & Real-Time Monitoring
+### ⚡ 100 MW Thermal Power Plant
 
-A team project integrating boiler, HP/IP/LP turbines, generator, step-up transformer and grid interface in MATLAB/Simulink. Includes closed-loop process control, load variation studies, generator synchronization, alarm monitoring and real-time visualization of simulation data.
+**Dynamic simulation & real-time monitoring framework**
 
-**Engineering stack:** MATLAB/Simulink · Node-RED · InfluxDB · Grafana
+Boiler-to-grid simulation integrating HP/IP/LP turbines, generator and step-up transformer. Closed-loop control, load variation analysis, generator synchronization, alarm monitoring and visualization of simulation data.
 
-[Explore the interactive project and monitoring dashboard →](https://sameer-thermal-plant-demo.bushyjoy1024.chatgpt.site)
+![MATLAB](https://img.shields.io/badge/MATLAB-21262D?style=flat-square&logoColor=white) ![Simulink](https://img.shields.io/badge/Simulink-21262D?style=flat-square) ![Node-RED](https://img.shields.io/badge/Node--RED-21262D?style=flat-square&logo=nodered&logoColor=E65C65) ![InfluxDB](https://img.shields.io/badge/InfluxDB-21262D?style=flat-square&logo=influxdb&logoColor=69B9F0) ![Grafana](https://img.shields.io/badge/Grafana-21262D?style=flat-square&logo=grafana&logoColor=F4A347)
 
-*Project documentation and demonstration are public; the original integrated simulation model remains private.*
+[Explore the interactive dashboard and project →](https://sameer-thermal-plant-demo.bushyjoy1024.chatgpt.site)
 
-### MYTHIC | Aircraft Aileron DC Servo Motor Control
+*Public demonstration and documentation. Original integrated Simulink model is private.*
 
-An individual control engineering project featuring an electromechanical DC motor model, discrete PI position control, actuator voltage saturation and disturbance rejection. Evaluated angular responses under calm and turbulent air scenarios in Simulink.
+### ✈ MYTHIC | Aircraft Aileron DC Servo Motor Control
 
-**Engineering stack:** MATLAB/Simulink · Discrete PI control · Dynamic systems · Simulation Data Inspector
+**Closed-loop position control & disturbance rejection**
 
-[Explore the interactive simulation and model resources →](https://sameer-mythic-servo-control.bushyjoy1024.chatgpt.site)
+Electromechanical DC motor model, discrete PI controller and actuator voltage saturation. Angular response evaluated under calm and turbulent air scenarios using Simulation Data Inspector.
+
+![MATLAB](https://img.shields.io/badge/MATLAB-21262D?style=flat-square) ![Simulink](https://img.shields.io/badge/Simulink-21262D?style=flat-square) ![PI Control](https://img.shields.io/badge/Discrete_PI_Control-21262D?style=flat-square) ![Dynamics](https://img.shields.io/badge/Dynamic_Systems-21262D?style=flat-square)
+
+[Explore the interactive simulation and public model resources →](https://sameer-mythic-servo-control.bushyjoy1024.chatgpt.site)
 
 ---
 
-## Technical interests & tools
+## Technical skills
 
-| Domain | Skills and tools |
-| --- | --- |
-| Electrical engineering | Power systems, electrical machines, power electronics, control systems, signal processing |
-| Engineering simulation | MATLAB, Simulink, PVSyst, PSpice, MiPower |
-| Monitoring & communication | Node-RED, InfluxDB, Grafana, MQTT |
-| Documentation & analysis | Microsoft Excel, Word, PowerPoint |
+| Focus | Tools & knowledge |
+|---|---|
+| **Electrical engineering** | Power systems · Electrical machines · Power electronics · Control systems · Signal processing |
+| **Simulation** | MATLAB · Simulink · PVSyst · PSpice · MiPower |
+| **Industrial data** | Node-RED · InfluxDB · Grafana · MQTT |
+| **Documentation & analysis** | MS Word · PowerPoint · Excel |
 
-## Industrial experience
+## Experience & achievements
 
-**NTPC Limited, Dadri — Electrical Maintenance Industrial Trainee**
+- **National Institute of Technology, Silchar** — B.Tech Electrical Engineering (2024–2028), CGPA 9.19/10.
+- **NTPC Limited, Dadri** — Industrial trainee, Electrical Maintenance. Exposure to thermal and solar power generation, electrical protection, HT/LT distribution and industrial maintenance.
+- **BPCL × IIM Visakhapatnam National Techno-Managerial Ideathon** — Top 40 among 650 teams exclusively from IITs and NITs across India. Team SOLARNEX: RECLAIM, a recoverability-first predictive battery dispatch concept.
+- **Institution of Engineers (India), NIT Silchar** — Senior Executive, Students’ Chapter.
 
-Gained exposure to thermal and solar power generation, major plant equipment, electrical protection, HT/LT distribution, and industrial safety and maintenance practices.
+---
 
-## Competitions & innovation
+<div align="center">
 
-**BPCL × IIM Visakhapatnam National Techno-Managerial Ideathon — Team SOLARNEX**
+**Open to core electrical engineering internships and engineering collaborations.**
 
-Ranked in the Top 40 among 650 teams exclusively from IITs and NITs across India. Proposed RECLAIM, a recoverability-first predictive battery dispatch approach considering practical storage and operational constraints.
+[Connect on LinkedIn](https://www.linkedin.com/in/sameer-prajapati-9424aa348/)
 
-## Education
-
-**B.Tech, Electrical Engineering — NIT Silchar (2024–2028)** · CGPA: 9.19/10
-
-Open to core electrical engineering internships, project collaborations and opportunities in power and energy systems.
+</div>
